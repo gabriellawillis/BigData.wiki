@@ -1,4 +1,6 @@
-# ****2. Use Case: Implement MapReduce algorithm to perform analysis on YouTube dataset.****
+# ****2. Use Case: 
+
+Implement MapReduce algorithm to perform analysis on YouTube dataset.****
 ****Technologies Used:****
 * VirtualBox
 * Cloudera
