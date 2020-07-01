@@ -14,7 +14,7 @@
 
 * Master splits each job into tasks(MapReduce), and assigns tasks to worker nodes
 
-****Problem Statement 1:****
+## ****Problem Statement 1:****
 
 **Find out what are the top 5 categories with maximum number of videos uploaded.**
 
@@ -38,9 +38,7 @@ Command: hadoop fs -cat output/part-r-00000
 
 
 
-
-
-****Problem Statement 2:****
+## ****Problem Statement 2:****
 
 **Find the top 10 rated videos on YouTube.**
 
