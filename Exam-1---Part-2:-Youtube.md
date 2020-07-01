@@ -36,6 +36,10 @@ Command: hadoop fs -cat output/part-r-00000
 ![](https://github.com/gabriellawillis/BigData/blob/master/Exam1/Screenshots/Top5/top5%20output.png)
 
 
+
+
+
+
 ****Problem Statement 2:****
 
 **Find the top 10 rated videos on YouTube.**
