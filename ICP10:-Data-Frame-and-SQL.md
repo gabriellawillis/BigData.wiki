@@ -35,3 +35,7 @@ Source code can be found here: [SourceCode](https://github.com/gabriellawillis/B
 
 ### 2.Write a query to fetch 13th Row in the dataset. 
 ![](https://github.com/gabriellawillis/BigData/blob/master/ICP10/ICP10%20Screenshots/13thRow.png)
+
+# References
+* Lecture: https://umkc.app.box.com/s/sr1bqrc85odp3cdyui5wxmz333ia72dp
+* Lesson Plan: https://umkc.app.box.com/s/z6nd8cd4q0k9re2c6a2nwpt7ad7q64v8
