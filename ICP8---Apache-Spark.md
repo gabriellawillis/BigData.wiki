@@ -22,14 +22,14 @@ Sorting Output:
 ![](https://github.com/gabriellawillis/BigData/blob/master/ICP8/Screenshots/SortingOutput2.png)
 
 
-**# References:**
+**References:**
 
-Lecture: https://umkc.app.box.com/s/i7u5y88fk02460r8rnsf4cuiox0o6q9o
+* Lecture: https://umkc.app.box.com/s/i7u5y88fk02460r8rnsf4cuiox0o6q9o
 
-Lesson Plan: https://umkc.app.box.com/s/h7o4epqq1vd76mbfyswo4qcjzkg2d9rb
+* Lesson Plan: https://umkc.app.box.com/s/h7o4epqq1vd76mbfyswo4qcjzkg2d9rb
 
-http://allaboutscala.com/tutorials/chapter-1-getting-familiar-intellij-ide/scala-tutorial-first-hello-world-application/
+* http://allaboutscala.com/tutorials/chapter-1-getting-familiar-intellij-ide/scala-tutorial-first-hello-world-application/
 
-https://www.whizlabs.com/blog/apache-spark-limitations/
+* https://www.whizlabs.com/blog/apache-spark-limitations/
 
-http://spark.apache.org/downloads.html
+* http://spark.apache.org/downloads.html
