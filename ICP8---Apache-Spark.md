@@ -1,6 +1,6 @@
 Source code can be found here: [SourceCode](https://github.com/gabriellawillis/BigData/tree/master/ICP8/SourceCode)
 
-**# Spark Programming - Word Count**
+**Spark Programming - Word Count**
 
 * Write a spark program using text data as the input to count number of words
 
@@ -10,7 +10,7 @@ IntelliJ Word Count Code Snippet:
 Word Count Output:
 ![](https://github.com/gabriellawillis/BigData/blob/master/ICP8/Screenshots/WordCountOutput.png)
 
-**# Secondary Sorting in Map Reduce**
+**Secondary Sorting in Map Reduce**
 
 * Sort the values in the reducer phase
 
