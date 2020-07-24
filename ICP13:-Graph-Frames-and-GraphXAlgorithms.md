@@ -23,3 +23,6 @@
 
 ## Success 2.csv
 ![](https://github.com/gabriellawillis/BigData/blob/master/ICP13/2.csv%20screenshot.png)
+
+## References:
+* https://stackoverflow.com/questions/37146816/spark-scala-graphx-shortest-path-between-two-vertices
