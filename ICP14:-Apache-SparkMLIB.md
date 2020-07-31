@@ -1,4 +1,4 @@
-** SOURCE CODE: [Scala Files](https://github.com/gabriellawillis/BigData/tree/master/ICP14/src/main/scala) **
+**SOURCE CODE: [Scala Files](https://github.com/gabriellawillis/BigData/tree/master/ICP14/src/main/scala)**
 
 #  1. Classification
 ## a. Naïve Bayes
