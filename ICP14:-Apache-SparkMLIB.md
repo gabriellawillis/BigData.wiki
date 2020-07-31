@@ -7,21 +7,21 @@
 
 ## b. Decision Tree
 
-https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/decision_output.png
+![](https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/decision_output.png)
 
 ## c. Random Forest
 
-https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/randomforest_output.png
+![](https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/randomforest_output.png)
 
 # 2. Clustering
 ## a. KMeans
 
-https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/kmeans_output.png
+![](https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/kmeans_output.png)
 
 # 3. Regression
 ## Logistic Regression
 
-https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/logistic_output.png
+![](https://github.com/gabriellawillis/BigData/blob/master/ICP14/Screenshots/logistic_output.png)
 
 
 * Lesson Learned: Apache Spark MLib
